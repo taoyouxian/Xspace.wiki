@@ -1,10 +1,12 @@
-# 系统设计
+## 报告文档
+[big_data_practice.report](https://github.com/taoyouxian/Xspace/blob/master/xspace-datascience/src/main/java/cn/edu/ruc/iir/xpace/bigdata/report.pdf)
+## 系统设计
 系统设计将分别从推荐算法设计、数据集选择、数据分析等方面介绍。
-# 系统部署
+## 系统部署
 系统部署将分别从集群配置中的软硬件资源、测试数据说明等方面介绍。
-# 实验及结果
+## 实验及结果
 
-# 附件
+## 附件
 - 关于测试数据说明：
 1. 使用的ratings.dat的数据样本如下所示：
 ```
