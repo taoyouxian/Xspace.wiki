@@ -1,11 +1,18 @@
 ## 报告文档
-[big_data_practice.report](https://github.com/taoyouxian/Xspace/blob/master/xspace-datascience/src/main/java/cn/edu/ruc/iir/xpace/bigdata/report.pdf)
+- [big_data_practice.report](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/report.pdf)
+- [big_data_practice.ppt](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/report.pptx)
+- [Architecture Diagram](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/architecture diagram.vsd)
 ## 系统设计
 系统设计将分别从推荐算法设计、数据集选择、数据分析等方面介绍。
 ## 系统部署
 系统部署将分别从集群配置中的软硬件资源、测试数据说明等方面介绍。
 ## 实验及结果
-
+- 设置运行环境
+![params&run](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/params&run.png)
+- 模型训练过程
+![train model](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/train model.png)
+- 电影推荐结果
+![result](https://github.com/taoyouxian/Xspace/blob/master/docs/pub/big_data_practice/result.png)
 ## 附件
 - 关于测试数据说明：
 1. 使用的ratings.dat的数据样本如下所示：
